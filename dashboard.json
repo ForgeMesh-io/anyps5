@@ -1,0 +1,15 @@
+{
+  "active_participants": 0,
+  "clock": "2026-12-04T22:51:11Z",
+  "counts": {
+    "AVAILABLE": 7,
+    "BLOCKED": 7
+  },
+  "needs_human_decision": [],
+  "oldest_submission": null,
+  "paused": false,
+  "total_tasks": 14,
+  "validation_queue": 0,
+  "validation_queue_age_seconds": null,
+  "version": 1
+}
